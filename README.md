@@ -6,4 +6,5 @@ theres like nothing to me lolzzz
 
 
 https://colormytree.me/2026/01MAFW9Y65C1D0S29A4XDD54BE - color my tree !
+\
 https://rentry.co/YOURCUTECOMPUTER <- PASTEL GOTH, SHORT INTRO.  
