@@ -6,8 +6,7 @@ theres like nothing to me lolzzz
 
 im new to homestuck so forgive me if i get things wrong #ok im on act 2!
 
-
-https://colormytree.me/2026/01MAFW9Y65C1D0S29A4XDD54BE - color my tree !
+https://artfight.net/~ladydeathflower <- art fight!!!
 \
 https://rentry.co/YOURCUTECOMPUTER <- PASTEL GOTH, SHORT INTRO.  
 \
